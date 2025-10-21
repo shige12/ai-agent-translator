@@ -10,7 +10,7 @@
 ## 快速开始
 1. 克隆项目：
    ```
-   git clone https://github.com/yourname/ai-agent-translator.git
+   git clone https://github.com/shige12/ai-agent-translator.git
    cd ai-agent-translator
    ```
 2. 创建虚拟环境并安装依赖：
